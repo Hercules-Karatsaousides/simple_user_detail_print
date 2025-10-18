@@ -17,7 +17,7 @@ int main() {
     cout << "* " << left << setw(LABEL_WIDTH) << "Occupation" << " : " << right << setw(VALUE_WIDTH) << "None" << " *" << endl;
     cout << string(34, '*') << endl;
 
-    cout << "Press [Enter] to exit" << endl;d
-    getchar();
+    cout << "Press [Enter] to exit" << endl;
+    cin.get();
     return 0;
 }
